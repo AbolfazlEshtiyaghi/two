@@ -1,0 +1,39 @@
+{
+  "menu": [
+    { "id": 1, "title": "Home", "link": "https://google.com " },
+    { "id": 2, "title": "digikala", "link": "https://digikala.com " },
+    { "id": 3, "title": "aparat", "link": "https://aparat.com" },
+    { "id": 4, "title": "elecode", "link": "https://elecodeiranzamin.com" }
+  ],
+  "slider": [
+    {
+      "id": 1,
+      "image": "https://www.worldhistory.org/img/r/p/500x600/12580.jpg?v=1704759063",
+      "alt": 1
+    },
+    {
+      "id": 2,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ee/By_Dore%2C_Gustave%3B_La_Sainte_Trinite.jpg",
+      "alt": 2
+    },
+    {
+      "id": 3,
+      "image": "https://images.squarespace-cdn.com/content/v1/54642373e4b024e8934bf4f4/8c711e5f-367a-43a8-8d43-ef18a3a04508/the+citadel.jpg",
+      "alt": 3
+    },
+    {
+      "id": 4,
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1PFjBQH2CO6kWO7sRo3JSLnM08fZahq-gReIRxGcsQ1S3ACEn",
+      "alt": 4
+    }
+  ],
+  "products":[
+    {"title":"one","image":"https://images.squarespace-cdn.com/content/v1/54642373e4b024e8934bf4f4/8c711e5f-367a-43a8-8d43-ef18a3a04508/the+citadel.jpg","caption":"  Lorem ipsum dolor, sit amet consectetur adipisicing elit. Doloremque eligendi nisi modi nesciunt excepturi rerum, soluta enim sed blanditiis, dolor minima perferendis atque pariatur corrupti inventore nam eius ad facilis nulla! Optio accusantium molestiae hic, eaque cupiditate aut tempora facere dolorum. Facere ipsa corporis delectus voluptates soluta quasi commodi nostrum, iste repudiandae voluptatibus, dolores, dolorem sunt est animi atque nihil quos in excepturi. Sed, molestiae. Natus perferendis aliquid, eius, expedita laborum recusandae, repudiandae incidunt fuga laudantium voluptatem alias nisi libero doloribus? Voluptatum consequuntur, dolores, error provident accusamus nemo officia cumque ad suscipit mollitia itaque ipsam, ratione eligendi eveniet molestias quas?"}
+  ],
+  "footer":[
+    {"id":1,"title":"Home","link": "https://google.com "},
+    {"id":1,"title":"aparat","link": "https://aparat.com"},
+    {"id":1,"title":"digikala","link": "https://digikala.com "},
+    {"id":1,"title":"elecode","link": "https://elecodeiranzamin.com"}
+  ]
+}
